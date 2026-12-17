@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Найцікавіші історичні та архітектурні місця Луцька.">
+  <title>Цікаві місця Луцька</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { background: #fbf8f1; color: #26394a; font-family: 'Manrope', sans-serif; line-height: 1.7; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 90%; max-width: 1100px; margin: auto; }
+    header { background: #fbf8f1; border-bottom: 1px solid #e1e8eb; position: sticky; top: 0; z-index: 10; }
+    .nav { min-height: 75px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .logo { font-size: 25px; font-weight: 800; color: #477fa5; letter-spacing: 2px; }
+    nav { display: flex; gap: 30px; }
+    nav a { font-size: 14px; font-weight: 700; color: #526a7b; transition: color .2s; }
+    nav a:hover, nav a.active { color: #376f98; }
+    .button { display: inline-block; padding: 12px 23px; border-radius: 30px; background: linear-gradient(135deg, #8bb9d5, #4f82a8); color: white; font-size: 13px; font-weight: 800; transition: .3s; }
+    .button:hover { transform: translateY(-3px); box-shadow: 0 10px 25px #4f82a844; }
+    .eyebrow { color: #b58b4e; font-size: 11px; font-weight: 800; letter-spacing: 3px; margin-bottom: 12px; }
+    .page-head { text-align: center; padding: 80px 0; background: linear-gradient(135deg, #eaf4fa, #fbf8f1); }
+    .page-head h1 { font: 800 clamp(40px, 6vw, 60px)/1.15 'Playfair Display', serif; margin-bottom: 12px; }
+    .page-head p:not(.eyebrow) { color: #687b8b; max-width: 650px; margin: auto; }
+    .section { padding: 80px 0; }
+    .soft { background: #eaf4fa; }
+    .places { display: grid; gap: 28px; }
+    .place { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; background: white; padding: 20px; border-radius: 22px; box-shadow: 0 12px 28px #344e6110; }
+    .place:nth-child(even) img { order: 2; }
+    .place img { width: 100%; height: 280px; object-fit: cover; border-radius: 16px; display: block; }
+    .place h2 { font: 700 32px/1.2 'Playfair Display', serif; margin-bottom: 15px; }
+    .place p:not(.eyebrow) { color: #687b8b; margin-bottom: 12px; }
+    .tip { background: #fbf8f1; border-left: 3px solid #d7ad68; padding: 12px 15px; border-radius: 0 10px 10px 0; font-size: 12px; color: #687b8b; }
+    .quote { text-align: center; padding: 45px; border-radius: 25px; background: linear-gradient(120deg, #4f7f9f, #8bb9d4); color: white; }
+    .quote h2 { font: 700 32px/1.2 'Playfair Display', serif; margin-bottom: 15px; }
+    .quote .button { margin-top: 20px; background: #fbf8f1; color: #376f98; }
+    footer { background: #263f52; color: #dce7ed; text-align: center; padding: 28px; font-size: 13px; }
+    @media (max-width: 760px) {
+      .nav { flex-wrap: wrap; padding: 14px 0; }
+      nav { order: 3; width: 100%; justify-content: center; gap: 20px; }
+      .place { grid-template-columns: 1fr; }
+      .place:nth-child(even) img { order: 0; }
+      .place img { height: 240px; }
+      .section { padding: 58px 0; }
+      .page-head { padding: 60px 0; }
+      .quote { padding: 32px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="index.html">ЛУЦЬК</a>
+      <nav aria-label="Головна навігація">
+        <a href="index.html">Головна</a>
+        <a class="active" href="storinka.html">Цікаві місця</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">ПОДОРОЖ СТАРИМ МІСТОМ</p>
+        <h1>Цікаві місця Луцька</h1>
+        <p>Від середньовічних мурів до затишних вулиць — відкрий для себе найцікавіші куточки міста.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container places">
+        <article class="place" id="castle">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lutsk%20Castle%20from%20Styr.jpg?width=1200" alt="Замок Любарта" loading="lazy">
+          <div>
+            <p class="eyebrow">01 / ІСТОРІЯ</p>
+            <h2>Замок Любарта</h2>
+            <p>Луцький замок — одна з найвідоміших історичних пам'яток України. Його кам'яні мури та високі вежі формують впізнаваний силует міста.</p>
+            <p>Фортеця активно розбудовувалася у XIV столітті за князя Любарта. Сьогодні тут працюють музейні експозиції.</p>
+            <div class="tip">Цікаво: замок Любарта зображений на українській банкноті номіналом 200 гривень.</div>
+          </div>
+        </article>
+
+        <article class="place" id="street">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%C5%81uck%20-%20deptak%20%C5%81esi%20Ukrainki%20-%2012.10.2024%2012-52-38.jpg?width=1200" alt="Вулиця Лесі Українки" loading="lazy">
+          <div>
+            <p class="eyebrow">02 / ПРОГУЛЯНКИ</p>
+            <h2>Вулиця Лесі Українки</h2>
+            <p>Одна з найвідоміших пішохідних вулиць Луцька. Тут можна побачити старовинні фасади, магазини та затишні кав'ярні.</p>
+            <p>Це чудове місце для прогулянок, зустрічей із друзями та відпочинку.</p>
+          </div>
+        </article>
+
+        <article class="place" id="cathedral">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Saints%20Peter%20and%20Paul%20cathedral%2C%20Lutsk%20%284%29.jpg?width=1200" alt="Собор Петра і Павла" loading="lazy">
+          <div>
+            <p class="eyebrow">03 / АРХІТЕКТУРА</p>
+            <h2>Собор Петра і Павла</h2>
+            <p>Це одна з найвиразніших архітектурних пам'яток історичного центру Луцька. Собор і колегіум поруч із ним зводили у XVII столітті.</p>
+            <p>Велична споруда є важливою частиною історичного ансамблю Старого міста.</p>
+          </div>
+        </article>
+
+        <article class="place" id="oldtown">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kafedralna%20Street%2C%20Lutsk.jpg?width=1200" alt="Старий Луцьк" loading="lazy">
+          <div>
+            <p class="eyebrow">04 / СПАДЩИНА</p>
+            <h2>Старий Луцьк</h2>
+            <p>Старе місто — це район вузьких вуличок, давніх будівель і пам'яток, які зберігають пам'ять про різні періоди історії Волині.</p>
+            <p>Прогулянка цим районом допоможе відчути справжню атмосферу давнього Луцька.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="container quote">
+        <h2>Луцьк вартий того, щоб його побачити!</h2>
+        <p>До нових зустрічей у нашому місті!</p>
+        <a href="index.html" class="button">На головну →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Луцьк — місто з історією</footer>
+</body>
+</html>

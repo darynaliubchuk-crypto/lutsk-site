@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Дізнайтеся більше про історію, архітектуру та цікаві місця Луцька.">
+  <title>Луцьк — місто з історією</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { background: #fbf8f1; color: #26394a; font-family: 'Manrope', sans-serif; line-height: 1.7; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 90%; max-width: 1100px; margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; background: #fbf8f1; border-bottom: 1px solid #e1e8eb; }
+    .nav { min-height: 75px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .logo { color: #477fa5; font-size: 25px; font-weight: 800; letter-spacing: 2px; }
+    nav { display: flex; gap: 30px; }
+    nav a { color: #526a7b; font-size: 14px; font-weight: 700; transition: color .2s; }
+    nav a:hover, nav a.active { color: #376f98; }
+    .button { display: inline-block; padding: 12px 23px; border-radius: 30px; background: linear-gradient(135deg, #8bb9d5, #4f82a8); color: white; font-size: 13px; font-weight: 800; transition: .3s; }
+    .button:hover { transform: translateY(-3px); box-shadow: 0 10px 25px #4f82a844; }
+    .hero { min-height: 560px; display: flex; align-items: center; background: linear-gradient(90deg, #152f43d9, #152f4330), url('https://commons.wikimedia.org/wiki/Special:FilePath/Lutsk%20Castle%20from%20Styr.jpg?width=1800') center/cover; }
+    .hero-content { width: 90%; max-width: 1100px; margin: auto; color: white; padding: 70px 0; }
+    .eyebrow { color: #c69a5b; font-size: 11px; font-weight: 800; letter-spacing: 3px; margin-bottom: 12px; }
+    .hero h1 { font: 800 clamp(42px, 7vw, 74px)/1.1 'Playfair Display', serif; margin-bottom: 20px; }
+    .hero p:not(.eyebrow) { max-width: 570px; margin-bottom: 28px; color: #f1f5f7; }
+    .section { padding: 80px 0; }
+    .soft { background: #eaf4fa; }
+    h2 { font: 700 clamp(30px, 4vw, 42px)/1.2 'Playfair Display', serif; margin-bottom: 18px; }
+    .intro { display: grid; grid-template-columns: 1fr 1fr; gap: 45px; align-items: center; }
+    .intro p:not(.eyebrow) { color: #687b8b; margin-bottom: 14px; }
+    .photo { height: 360px; border-radius: 24px; overflow: hidden; box-shadow: 0 15px 40px #385b751c; }
+    .photo img, .card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .stats { display: flex; gap: 12px; margin-top: 25px; }
+    .stat { flex: 1; background: white; padding: 15px; border-radius: 15px; }
+    .stat strong { display: block; color: #4e83a7; font: 700 23px 'Playfair Display', serif; }
+    .stat span { font-size: 11px; color: #687b8b; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 30px; }
+    .card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 12px 28px #344e6110; transition: transform .3s; }
+    .card:hover { transform: translateY(-7px); }
+    .card img { height: 205px; }
+    .card-body { padding: 20px; }
+    .card h3 { font: 700 23px 'Playfair Display', serif; margin-bottom: 8px; }
+    .card p { color: #687b8b; font-size: 13px; }
+    .center { text-align: center; margin-top: 35px; }
+    .quote { text-align: center; padding: 45px; border-radius: 25px; background: linear-gradient(120deg, #4f7f9f, #8bb9d4); color: white; }
+    .quote h2 { margin-bottom: 12px; }
+    footer { background: #263f52; color: #dce7ed; text-align: center; padding: 28px; font-size: 13px; }
+    @media (max-width: 760px) {
+      .nav { flex-wrap: wrap; padding: 14px 0; }
+      nav { order: 3; width: 100%; justify-content: center; gap: 20px; }
+      .hero { min-height: 480px; }
+      .intro, .cards { grid-template-columns: 1fr; }
+      .stats { flex-wrap: wrap; }
+      .stat { min-width: 28%; }
+      .photo { height: 280px; }
+      .section { padding: 58px 0; }
+      .quote { padding: 32px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="index.html">ЛУЦЬК</a>
+      <nav aria-label="Головна навігація">
+        <a class="active" href="index.html">Головна</a>
+        <a href="storinka.html">Цікаві місця</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">ВОЛИНЬ · УКРАЇНА</p>
+        <h1>Луцьк — місто,<br>у яке закохуються</h1>
+        <p>Місто старовинних вуличок, величного замку, затишних кав'ярень та особливої атмосфери. Тут історія зустрічається із сучасністю.</p>
+        <a href="storinka.html" class="button">Дослідити Луцьк →</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container intro">
+        <div>
+          <p class="eyebrow">ЗНАЙОМСТВО З МІСТОМ</p>
+          <h2>Маленьке місто з великою історією</h2>
+          <p>Луцьк — адміністративний центр Волинської області та одне з найдавніших міст України. Перша літописна згадка про нього датується 1085 роком.</p>
+          <p>Місто розташоване на берегах річки Стир. Його історичний центр зберігає пам'ятки різних епох: від середньовічних укріплень до старовинних храмів і будинків.</p>
+          <div class="stats">
+            <div class="stat"><strong>1085</strong><span>Перша згадка</span></div>
+            <div class="stat"><strong>Стир</strong><span>Річка міста</span></div>
+            <div class="stat"><strong>Волинь</strong><span>Історичний край</span></div>
+          </div>
+        </div>
+        <div class="photo">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lutsk%20Castle%20from%20Styr.jpg?width=1200" alt="Луцький замок над річкою Стир" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="container">
+        <p class="eyebrow">ЩО ВАРТО ПОБАЧИТИ</p>
+        <h2>Відомі місця Луцька</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lutsk%20Castle%20from%20Styr.jpg?width=900" alt="Замок Любарта" loading="lazy">
+            <div class="card-body"><h3>Замок Любарта</h3><p>Головний символ Луцька та середньовічна фортеця.</p></div>
+          </article>
+          <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Saints%20Peter%20and%20Paul%20cathedral%2C%20Lutsk%20%284%29.jpg?width=900" alt="Собор Петра і Павла" loading="lazy">
+            <div class="card-body"><h3>Собор Петра і Павла</h3><p>Одна з найкрасивіших архітектурних пам'яток міста.</p></div>
+          </article>
+          <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kafedralna%20Street%2C%20Lutsk.jpg?width=900" alt="Старий Луцьк" loading="lazy">
+            <div class="card-body"><h3>Старий Луцьк</h3><p>Затишні вулички та старовинна архітектура.</p></div>
+          </article>
+        </div>
+        <div class="center"><a href="storinka.html" class="button">Більше цікавих місць →</a></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container quote">
+        <h2>Луцьк — місто, де живе історія!</h2>
+        <p>Відкрий для себе красу та неповторну атмосферу Волині.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Луцьк — місто з історією</footer>
+</body>
+</html>
